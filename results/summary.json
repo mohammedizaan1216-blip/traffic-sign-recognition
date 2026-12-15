@@ -1,0 +1,14 @@
+{
+  "selected_model": "SVM",
+  "train_annotation_count": 39209,
+  "test_annotation_count": 12630,
+  "train_used": 10456,
+  "test_used": 12630,
+  "tracks": 1307,
+  "features": 372,
+  "skipped_train": 0,
+  "skipped_test": 0,
+  "images_per_track": 8,
+  "min_class_count": 210,
+  "max_class_count": 2250
+}
